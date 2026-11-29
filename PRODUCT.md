@@ -28,12 +28,11 @@ A portfolio visitor who wants to see an editorial, visual-first layout with a sm
 ## Live URL and deploy state
 
 - Live: https://fashion.bookchaowalit.com (HTTP 200 on 2026-10-23).
-- The Vercel project `bookchaowalit-fashion-frontend` has no Git link and is deployed only by CLI. The last
-  production deployment is 2026-10-08 (CLI, commit d6a2fa3, Next 16.3.8): the Next 16.4.2 security patch was not
-  deployed because the Vercel free-plan daily deployment limit was hit on 2026-10-23. A push to `main` does not
-  deploy; the live site lags `main` until the coordinator deploys it and the owner connects Vercel Git to this
-  repository (owner action D9). `NEXT_PUBLIC_SENTRY_DSN` is already set on the Vercel project (Sentry project
-  `education-fashion-web`, org `personal-yu0`).
+- The Vercel project `bookchaowalit-fashion-frontend` is Git-linked to this repository with production branch `main`,
+  so a push to `main` starts a production deploy (production updates once the build succeeds) (verified 2026-11-28 via the Vercel API). On that date production was e07bf4a via Vercel
+  Git; main HEAD 181b600 is ahead only by docs/ commits. CI and the Vercel deploy run separately.
+  `NEXT_PUBLIC_SENTRY_DSN` is already set on the Vercel project (Sentry project `education-fashion-web`, org
+  `personal-yu0`).
 
 ## Boundaries
 

@@ -4,7 +4,7 @@ An editorial lookbook over four self-authored styling studies. Filter by silhoue
 material notes, or step through the visible looks with "Next study". Sample content only, kept in the code. It does
 not sell products or imply any brand relationship.
 
-Live: https://fashion.bookchaowalit.com (deployed by Vercel CLI; it can lag `main`, see `PRODUCT.md`).
+Live: https://fashion.bookchaowalit.com (deployed by Vercel Git on push to `main`, see `PRODUCT.md`).
 
 ## What it does not do
 
